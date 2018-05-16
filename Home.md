@@ -1,5 +1,6 @@
 Welcome to the hybsearch wiki!
 
+The cache-warming script:
 ```
 npm i -g hybsearch-cli
 
