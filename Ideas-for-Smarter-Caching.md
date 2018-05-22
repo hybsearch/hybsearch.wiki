@@ -1,0 +1,1 @@
+If we could take into account only the options that each step used, we could share more caches (ie, if you change the BEAST step, you'd only need to re-compute BEAST + anything that relied on BEAST's output).
