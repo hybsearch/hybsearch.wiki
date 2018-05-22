@@ -1,1 +1,3 @@
 If we could take into account only the options that each step used, we could share more caches (ie, if you change the BEAST step, you'd only need to re-compute BEAST + anything that relied on BEAST's output).
+
+It would be nice if we could get a representative hash of every function used by a step in the pipeline, so that the caches could be automatically invalidated when the code changed. (Would we have to walk the tree of `import`s and hash each file that's depended on? … Probably.)
