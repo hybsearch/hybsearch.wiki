@@ -174,6 +174,16 @@ These certainly are not the only ones. How do we know we know it will always be 
 
 See the `recursiveSearch` function in [ent.js](https://github.com/hybsearch/hybsearch/blob/master/server/ent/ent.js#L252) for our current algorithm.
 
+It works as follows:
+
+For each branching point in the tree, do the following:
+
+1. Collect all individuals in the 1st subtree into list A, and in the 2nd subtree into list B
+    * The same steps are eventually re-applied with A and B switched so it doesn't matter which one you pick first.
+    * If this branching point contains more than 2 subbranches, apply these steps to every pair among the subbranches
+2. Take an individual in A. Call this individual X.  If the species of X is found in B, and not everything in B is of species X, then declare X a nonmonophyletic individual!
+3. Everything in B that is not species X is now marked as nonmonophyletic, and paired with the individual X.  
+
 ## Submission
 
 If you have an algorithm that you can demonstrate is correct, please get in touch with freedber@stolaf.edu. We'd love to collaborate! Our pipeline is ready and we'd love to try and run it over thousands of species.
